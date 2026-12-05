@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://known-aeo.github.io/pediatrics-adolescent-clinic-guide/sitemap.xml
